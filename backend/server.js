@@ -9,7 +9,8 @@ app.use(cors());
 app.use(express.json());
 
 mongoose
-  .connect("mongodb://127.0.0.1:27017/studentenquiry")
+  .connect( "mongodb://kamaljeetkaur78144_db_user:Ty5jjV7Dskv9naPa@ac-ogrurtz-shard-00-00.w46tf9k.mongodb.net:27017,ac-ogrurtz-shard-00-01.w46tf9k.mongodb.net:27017,ac-ogrurtz-shard-00-02.w46tf9k.mongodb.net:27017/?ssl=true&replicaSet=atlas-uwy0od-shard-0&authSource=admin&appName=projectCluster/student-enquiry"
+)
   .then(() => {
     console.log("mongodb connected");
   })
