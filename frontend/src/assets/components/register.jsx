@@ -279,21 +279,6 @@ if(result.ok){
             </button>
           </form>
 
-          {/* Divider */}
-          <div className="reg-divider">
-            <span>or sign up with</span>
-          </div>
-
-          {/* Social Options */}
-          <div className="reg-social-buttons">
-            <button type="button" className="reg-social-btn">
-              Google Account
-            </button>
-            <button type="button" className="reg-social-btn">
-              Campus SSO
-            </button>
-          </div>
-
           {/* Bottom Sign In Link */}
           <p className="reg-footer-text">
             Already have an account?{" "}

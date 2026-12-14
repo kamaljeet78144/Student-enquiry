@@ -166,21 +166,6 @@ if(logindata.ok){
             </button>
           </form>
 
-          {/* Divider */}
-          <div className="divider">
-            <span>or continue with</span>
-          </div>
-
-          {/* Alternative / Social Login Options */}
-          <div className="social-buttons">
-            <button type="button" className="social-btn">
-              Google Account
-            </button>
-            <button type="button" className="social-btn">
-              Campus SSO
-            </button>
-          </div>
-
           {/* Register Link & Help Footer */}
           <div className="form-footer">
             <p className="register-text">
