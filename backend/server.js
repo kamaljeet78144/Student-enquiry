@@ -7,7 +7,12 @@ const app = express();
 
 app.use(
   cors({
-    origin: ["https://student-enquiry.vercel.app", "http://localhost:5173"],
+    origin: [
+      "https://student-enquiry.vercel.app",
+      "https://kamal-studentenquiry.vercel.app",
+      "https://kamal-student-enquiry.vercel.app",
+      "http://localhost:5173",
+    ],
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true,
   })
