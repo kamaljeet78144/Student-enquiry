@@ -104,14 +104,6 @@ if(logindata.ok){
                 <input
                   type="radio"
                   name="role"
-                  id="role-counselor"
-                  value="counselor"
-                />
-                <label htmlFor="role-counselor">Counselor</label>
-
-                <input
-                  type="radio"
-                  name="role"
                   id="role-admin"
                   value="admin"
                 />

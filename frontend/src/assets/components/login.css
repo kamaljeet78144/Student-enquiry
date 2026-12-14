@@ -167,7 +167,7 @@
 /* Role Selector Pills */
 .role-options {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 8px;
   padding: 4px;
   background: #f5ede4;

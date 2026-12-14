@@ -117,14 +117,6 @@ if(result.ok){
                 <input
                   type="radio"
                   name="regRole"
-                  id="reg-counselor"
-                  value="counselor"
-                />
-                <label htmlFor="reg-counselor">Counselor</label>
-
-                <input
-                  type="radio"
-                  name="regRole"
                   id="reg-admin"
                   value="admin"
                 />
