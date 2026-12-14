@@ -31,7 +31,7 @@ export const Admin = () => {
 
   const dataa=async()=>{
     try{
-      const enqdata=await axios.get("http://localhost:8000/api/allenquires")
+      const enqdata=await axios.get("https://student-enquiry.onrender.com/api/allenquires")
       if(enqdata.data.statuscode==1){
         setenquiry(enqdata.data.enquirydata)
       }
@@ -47,7 +47,7 @@ export const Admin = () => {
   // get api  from  enquiry model schema for show total, count 
 
   const getstatus=async()=>{
-    const res=await axios.get("http://localhost:8000/api/status")
+    const res=await axios.get("https://student-enquiry.onrender.com/api/status")
     settotal(res.data.total)
     setpending(res.data.pending)
     setprogress(res.data.progress)

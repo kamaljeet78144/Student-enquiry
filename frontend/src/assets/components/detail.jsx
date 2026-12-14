@@ -38,7 +38,7 @@ const navigate=useNavigate()
 const del =async(id)=>{
   const confirm= window.confirm("Do you want to  delete data ?")
   if(confirm==true){
-    const remove=await fetch(`http://localhost:8000/api/deletedata/${id}`,{method:"delete"})
+    const remove=await fetch(`https://student-enquiry.onrender.com/api/deletedata/${id}`,{method:"delete"})
     if(remove.ok){
       const rem=await remove.json()
       if(rem.statuscode==1){
@@ -69,7 +69,7 @@ const updatedata=(value)=>{
 
 const onupdate = async()=>{
 
-const data=await fetch(`http://localhost:8000/api/updatedata/${upid}`,{method:"put",
+const data=await fetch(`https://student-enquiry.onrender.com/api/updatedata/${upid}`,{method:"put",
   body:JSON.stringify({name,email,phone,city,course,topic,mode,message,status}),
   headers:{"content-type":"application/json"}
 

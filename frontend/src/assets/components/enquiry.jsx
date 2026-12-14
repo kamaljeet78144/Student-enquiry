@@ -29,7 +29,7 @@ export const Enquiry = () => {
 
     const enquiry=async(e)=>{
         e.preventDefault()
-        const response=await fetch("http://localhost:8000/api/enquiry",{method:"post",
+        const response=await fetch("https://student-enquiry.onrender.com/api/enquiry",{method:"post",
             body:JSON.stringify({name,email,phone,city,course,topic,mode,message,userid}),
             headers:{"content-type":"application/json"}
         })

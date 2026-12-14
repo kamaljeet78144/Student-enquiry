@@ -14,7 +14,7 @@ const navigate=useNavigate()
 
 const login=async(e)=>{
 e.preventDefault()
-const logindata= await fetch("http://localhost:8000/api/login",{method:"post",
+const logindata= await fetch("https://student-enquiry.onrender.com/api/login",{method:"post",
   body:JSON.stringify({email,password}),
   headers:{"content-type":"application/json"}
 })

@@ -5,12 +5,19 @@ const bcrypt = require("bcryptjs");
 
 const app = express();
 
-app.use(cors());
+app.use(
+  cors({
+    origin: ["https://student-enquiry.vercel.app", "http://localhost:5173"],
+    methods: ["GET", "POST", "PUT", "DELETE"],
+    credentials: true,
+  })
+);
 app.use(express.json());
 
 mongoose
-  .connect( "mongodb://kamaljeetkaur78144_db_user:Ty5jjV7Dskv9naPa@ac-ogrurtz-shard-00-00.w46tf9k.mongodb.net:27017,ac-ogrurtz-shard-00-01.w46tf9k.mongodb.net:27017,ac-ogrurtz-shard-00-02.w46tf9k.mongodb.net:27017/?ssl=true&replicaSet=atlas-uwy0od-shard-0&authSource=admin&appName=projectCluster/student-enquiry"
-)
+  .connect(
+    "mongodb://kamaljeetkaur78144_db_user:Ty5jjV7Dskv9naPa@ac-ogrurtz-shard-00-00.w46tf9k.mongodb.net:27017,ac-ogrurtz-shard-00-01.w46tf9k.mongodb.net:27017,ac-ogrurtz-shard-00-02.w46tf9k.mongodb.net:27017/student-enquiry?ssl=true&replicaSet=atlas-uwy0od-shard-0&authSource=admin&appName=projectCluster"
+  )
   .then(() => {
     console.log("mongodb connected");
   })
@@ -209,6 +216,7 @@ app.put("/api/updatedata/:id", async(req,res)=>{
 })
 
 
-app.listen(8000, () => {
-  console.log("server is running on port 8000");
+const PORT = process.env.PORT || 8000;
+app.listen(PORT, () => {
+  console.log(`server is running on port ${PORT}`);
 });

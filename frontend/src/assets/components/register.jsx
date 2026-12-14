@@ -37,7 +37,7 @@ const post=async(e)=>{
 if(password.length<8){
     return alert("password must be atleast 8 characters")
 }
-    const result=await fetch("http://localhost:8000/api/register",{method:"post",
+    const result=await fetch("https://student-enquiry.onrender.com/api/register",{method:"post",
         body:JSON.stringify({name,phone,email,course,gender,password,confirm}),
         headers:{"content-type":"application/json"}
     })
